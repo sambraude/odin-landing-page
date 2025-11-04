@@ -1,0 +1,10 @@
+.first-quarter{
+    display: flex;
+    background-color: #1F2937;
+    color: white;
+    font: Roboto; 
+    margin-top: 0px;
+    padding: 0px;
+    justify-content: center;
+}
+
